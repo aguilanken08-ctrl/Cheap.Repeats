@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<head>
+  <title>Gallery - cheap.repeats</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      font-family: Arial, sans-serif;
+      color: #333;
+      min-height: 100vh;
+	  overflow: hidden;
+      background: linear-gradient(135deg, #FFE5B4 0%, #FFD9A0 100%);
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #4BCFFF;
+      padding: 15px 40px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+    }
+
+    .logo img {
+      height: 50px;
+      width: auto;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    .nav-links li a {
+      text-decoration: none;
+      color: #FFFFFD;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .nav-links li a:hover {
+      color: #F3ED49;
+    }
+
+    .gallery-container {
+      max-width: 1200px;
+      margin: 120px auto 60px;
+      padding: 0 20px;
+    }
+
+    .gallery-header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .gallery-header h2 {
+      color: #DF58AA;
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+
+    .gallery-header p {
+      font-size: 15px;
+      color: #555;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .gallery-item {
+      background-color: #FFFFFD;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .gallery-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-caption {
+      padding: 12px 15px;
+      text-align: center;
+      color: #333;
+      font-size: 15px;
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <div class="logo">
+      <img src="logo.png" alt="Logo">
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <section class="gallery-container">
+    <div class="gallery-header"><br><br><br>
+      <h2>Clothing Inspiration</h2>
+      <p>Browse outfit ideas and style inspo featuring our preloved finds.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="gallery1.jpg" alt="Vintage Outfit">
+        <div class="gallery-caption">Vintage Aesthetic</div>
+      </div>
+      <div class="gallery-item">
+        <img src="gallery2.jpg" alt="Casual Chic">
+        <div class="gallery-caption">Casual Chic</div>
+      </div>
+      <div class="gallery-item">
+        <img src="gallery3.jpg" alt="Minimalist Look">
+        <div class="gallery-caption">Minimalist Fit</div>
+      </div>
+      <div class="gallery-item">
+        <img src="gallery4.jpg" alt="Floral Outfit">
+        <div class="gallery-caption">Floral Summer</div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

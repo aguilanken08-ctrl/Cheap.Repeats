@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<head>
+  <title>Preloved Clothes</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      height: 100%;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+      background-color: #FFFFFD;
+      color: #333;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #4BCFFF;
+      padding: 15px 40px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+    }
+
+    .logo img {
+      height: 50px;
+      width: auto;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    .nav-links li a {
+      text-decoration: none;
+      color: #FFFFFD;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .nav-links li a:hover {
+      color: #F3ED49;
+    }
+
+    .banner {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+      background: linear-gradient(135deg, #DF58AA 40%, #F3ED49 100%);
+      color: #FFFFFD;
+    }
+
+    .banner h1 {
+      font-size: 3;
+      margin-bottom: 20px;
+    }
+
+    .banner p {
+      font-size: 1.2;
+      margin-bottom: 30px;
+      max-width: 600px;
+    }
+
+    .banner button {
+      background-color: #F3ED49;
+      color: #333;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 25px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .banner button:hover {
+      background-color: #DF58AA;
+      color: #FFFFFD;
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <div class="logo">
+      <img src="logo.png" alt="Logo">
+    </div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <section class="banner">
+	<br><br>
+    <h1>Preloved Fashion, New Stories</h1>
+    <p>Shop high-quality preloved clothes that deserve a second chance. <br>Sustainable, affordable, and stylish – just for you.</p>
+    <a href="products.html">
+        <button>Shop Now</button>
+    </a>
+  </section>
+</body>
+</html>

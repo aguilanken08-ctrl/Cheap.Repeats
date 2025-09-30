@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<head>
+  <title>Products - cheap.repeats</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      font-family: Arial, sans-serif;
+      color: #333;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #FFE5B4 0%, #FFD9A0 100%);
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #4BCFFF;
+      padding: 15px 40px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+    }
+
+    .logo img {
+      height: 50px;
+      width: auto;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    .nav-links li a {
+      text-decoration: none;
+      color: #FFFFFD;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .nav-links li a:hover {
+      color: #F3ED49;
+    }
+
+    .content {
+      max-width: 1100px;
+      margin: 120px auto 60px;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .product-card {
+      background-color: #FFFFFD;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+    }
+
+    .product-img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .product-info {
+      padding: 15px;
+      flex-grow: 1;
+    }
+
+    .product-info h3 {
+      margin-bottom: 10px;
+      color: #DF58AA;
+      font-size: 19.2px;
+    }
+
+    .product-info p {
+      font-size: 15.2px;
+      margin-bottom: 12px;
+      line-height: 1.5;
+    }
+
+    .product-price {
+      font-weight: bold;
+      color: #333;
+      font-size: 16px;
+    }
+	
+	.buy-button {
+		margin-top: 10px;
+		padding: 10px 20px;
+		background-color: #DF58AA;
+		color: #fff;
+		border: none;
+		border-radius: 20px;
+		font-size: 14px;
+		cursor: pointer;
+		transition: 0.3s;
+	}
+
+	.buy-button:hover {
+		background-color: #F3ED49;
+		color: #333;
+	}
+  </style>
+</head>
+
+<body>
+  <nav>
+    <div class="logo">
+      <img src="logo.png" alt="Logo">
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <section class="content">
+    <div class="product-card">
+      <img src="product1.jpg" alt="Product 1" class="product-img">
+      <div class="product-info">
+        <h3>Denim Jacket</h3>
+        <p>A timeless denim jacket, perfect for layering and everyday wear.</p>
+        <p class="product-price">₱150</p>
+		<button class="buy-button">Buy</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="product2.jpg" alt="Product 2" class="product-img">
+      <div class="product-info">
+        <h3>Lacey Summer Dress</h3>
+        <p>Lightweight and breezy dress, ideal for warm sunny days.</p>
+        <p class="product-price">₱550</p>
+		<button class="buy-button">Buy</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="product3.jpg" alt="Product 3" class="product-img">
+      <div class="product-info">
+        <h3>Acid Wash Black Shorts</h3>
+        <p>Comfortable preloved shorts that go with any outfit.</p>
+        <p class="product-price">₱50</p>
+		<button class="buy-button">Buy</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="product4.jpg" alt="Product 4" class="product-img">
+      <div class="product-info">
+        <h3>Vintage Nine West Top</h3>
+        <p>A classic Nine West piece that blends timeless style with everyday comfort.</p>
+        <p class="product-price">₱400</p>
+		<button class="buy-button">Buy</button>
+      </div>
+    </div>
+	
+    <div class="product-card">
+      <img src="product5.jpg" alt="Product 5" class="product-img">
+      <div class="product-info">
+        <h3>Asymmetrical Mini Skirt</h3>
+        <p>Trendy and chic mini skirt with an asymmetrical cut for a bold look.</p>
+        <p class="product-price">₱280</p>
+		<button class="buy-button">Buy</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="product6.jpg" alt="Product 6" class="product-img">
+      <div class="product-info">
+        <h3>Floral Tank Top</h3>
+        <p>Light and breezy tank top with floral prints, perfect for casual days.</p>
+        <p class="product-price">₱150</p>
+		<button class="buy-button">Buy</button>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
